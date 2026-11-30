@@ -3,5 +3,5 @@ tgcrypto==1.2.5
 asyncpg==0.32.0
 redis==8.1.0
 python-dotenv==1.2.4
-yt-dlp[default,curl-cffi]==2026.10.26
+yt-dlp[default,curl-cffi]==2026.11.23
 curl-cffi==0.17.0
